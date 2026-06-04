@@ -35,4 +35,4 @@ fixtures:
   - outlet_campana:
     type: plaqueta
     link: COC.W.90
-    position: {from: right, offset: 1.25, height: 1.20}
+    position: {from: right, offset: 1.25, height: 1.06}

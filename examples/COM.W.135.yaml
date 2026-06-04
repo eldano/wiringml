@@ -6,7 +6,7 @@ overviews:
   casing:
     type: 3x4
     conduit_1: {wall: left, position: center}
-    conduit_2: {wall: top, position: right}
+    conduit_2: {wall: top, position: right, external: true}
   cover:
     type: modules
     modules:
@@ -20,7 +20,7 @@ components:
     x: 60
     y: 180
   conduit_2:
-    type: conduit
+    type: conduit_ext
     x: 320
     y: 30
   plug:

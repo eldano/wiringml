@@ -17,34 +17,34 @@ overviews:
       - switch-1p
 
 notes:
-  - Switch 1 enciende luces de techo del comedor
-  - Switch 2 controla luces de la barra
-  - ⚠️ Esta boca es controlada por 2 térmicas distintas
+  - Switch 1 (arriba) controla luces de techo del comedor
+  - Switch 2 (abajo) controla luces de la barra
+  - ⚠️ Esta boca es controlada por 2 térmicas distintas (desde cond.3 llegan 5 cables. 2 van a switch_1 y 2 + gnd van a bornera)
   - Las tomas del comedor y las luces de la barra están en el mismo circuito
   - Las luces del techo del comedor están en circuito independiente.
   - Sería mejor que las luces de la barra y del comedor estén en 1 circuito y los tomas del comedor en otro
   - cond.1 va a las luces de la barra
   - cond.2 va a las luces del techo del comedor que están una después de la otra.
-  - cond.3 parece ser el que viene del circuito principal.
-  - cond.4 parece ser la continuación del circuito y dirigirse a los tomas de la pared comedor W
+  - cond.3 viene del circuito principal y trae 2 circuitos. Uno para luces comedor y otro para luces barra + tomas COM.W
+  - cond.4 es la continuación del circuito y va a los tomas de COM.W
   - ⚠️ Switch_2 parece estar cortando el neutro y no la fase
 
 components:
   conduit_1:
     type: conduit
-    x: 480
+    x: 440
     y: 30
   conduit_2:
     type: conduit
     x: 270
-    y: 180
+    y: 140
   conduit_3:
     type: conduit
-    x: 80
+    x: 120
     y: 380
   conduit_4:
     type: conduit
-    x: 480
+    x: 440
     y: 380
   bornera:
     type: 3-chan
@@ -52,11 +52,11 @@ components:
     y: 320
   switch_1:
     type: switch-1p
-    x: 100
-    y: 130
+    x: 160
+    y: 110
   switch_2:
     type: switch-1p
-    x: 420
+    x: 380
     y: 240
 
 wires:
@@ -79,7 +79,7 @@ wires:
   - color: brown
     from: bornera.c.bottom
     to: conduit_4.left
-  
+
   - color: white
     from: bornera.a
     to: switch_2.left

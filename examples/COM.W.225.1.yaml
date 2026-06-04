@@ -22,34 +22,34 @@ components:
   conduit_1:
     type: conduit
     x: 60
-    y: 180
+    y: 280
   conduit_2:
     type: conduit
-    x: 560
-    y: 180
+    x: 530
+    y: 280
   bornera:
     type: 2-chan
-    x: 340
-    y: 100
+    x: 160
+    y: 200
   plug_1:
     type: tipo_l
-    x: 200
+    x: 380
     y: 60
   plug_2:
     type: tipo_l
-    x: 200
-    y: 280
+    x: 380
+    y: 180
 
 wires:
   - color: white
-    from: conduit_1.right
-    to: bornera.b.bottom
+    from: conduit_1.top
+    to: bornera.b
   - color: brown
-    from: conduit_1.right
-    to: bornera.a.bottom
+    from: conduit_1.top
+    to: bornera.a
   - color: green
-    from: conduit_1.right
-    to: plug_2.gnd.top
+    from: conduit_1.bottom
+    to: plug_2.gnd.bottom
 
   - color: white
     from: plug_2.left.top
