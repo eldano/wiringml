@@ -8,6 +8,7 @@ const DIN_H       = 30 * SCALE; // 75px
 const RAIL_GAP    = 25 * SCALE; // 62.5px — vertical gap between rail rows
 const RAIL_OFFSET = 10 * SCALE; // 25px  — left/right inset before first component
 const MARGIN      = 40;
+const INNER_PAD   = 40;         // vertical padding between enclosing rect and rails
 const TITLE_H     = 50;
 const LINE_H      = 22;
 
@@ -92,23 +93,27 @@ function render({ title, din_rails, din_slots, components, layout, notes }, _lay
 
   const dinW = RAIL_OFFSET + slotCount * COMP_W + (slotCount - 1) * COMP_SEP + RAIL_OFFSET;
 
-  const titleH    = title ? TITLE_H : 0;
+  const titleH    = INNER_PAD;
   const railsH    = railCount * COMP_H + Math.max(0, railCount - 1) * RAIL_GAP;
   const noteLines = notes
     ? notes.split('\n').filter((l, i, a) => i < a.length - 1 || l.trim() !== '')
     : [];
   const notesH = noteLines.length > 0 ? LINE_H + noteLines.length * LINE_H : 0;
 
-  const totalW = r(dinW + MARGIN * 2);
-  const totalH = r(titleH + railsH + notesH + MARGIN * 2);
+  const totalW   = r(dinW + MARGIN * 2);
+  const rectBottom = (MARGIN - 4) + r(railsH + INNER_PAD * 2 + 8);
+  const totalH   = r(rectBottom + notesH + MARGIN);
 
   const parts = [];
 
   parts.push(`  <rect width="${totalW}" height="${totalH}" fill="#F5F5F5"/>`);
 
   if (title) {
-    parts.push(`  <text x="${MARGIN}" y="${MARGIN + 28}" font-family="sans-serif" font-size="20" font-weight="600" fill="#111">${escapeXml(title)}</text>`);
+    parts.push(`  <text x="${totalW - MARGIN}" y="${MARGIN - 10}" font-family="sans-serif" font-size="12" fill="#888" text-anchor="end">${escapeXml(title)}</text>`);
   }
+
+  // Enclosing rectangle around the rails area
+  parts.push(`  <rect x="6" y="${MARGIN - 4}" width="${totalW - 12}" height="${r(railsH + INNER_PAD * 2 + 8)}" fill="none" stroke="#333" stroke-width="1.5"/>`);
 
   for (let i = 1; i <= railCount; i++) {
     const railId      = `din_${i}`;
@@ -130,7 +135,7 @@ function render({ title, din_rails, din_slots, components, layout, notes }, _lay
   }
 
   if (noteLines.length > 0) {
-    const notesY = titleH + MARGIN + railsH + LINE_H;
+    const notesY = rectBottom + LINE_H;
     noteLines.forEach((line, i) => {
       parts.push(`  <text x="${MARGIN}" y="${r(notesY + i * LINE_H)}" font-family="sans-serif" font-size="14" fill="#444">${escapeXml(line)}</text>`);
     });
