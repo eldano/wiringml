@@ -5,6 +5,8 @@ din_slots: 7
 components:
   diferencial_1:
     type: diferencial
+    capacity: 25A
+    sensitivity: 30mA
   termica_2:
     type: termica
   termica_3:

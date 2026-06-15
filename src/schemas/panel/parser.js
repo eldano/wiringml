@@ -6,7 +6,7 @@ function parse(source) {
   const doc = yaml.load(source);
   const components = {};
   for (const [id, c] of Object.entries(doc.components || {})) {
-    components[id] = { type: c.type };
+    components[id] = { ...c };
   }
 
   const layout = {};
