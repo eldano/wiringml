@@ -1,0 +1,49 @@
+schema: panel
+title: Electrical Panel
+din_rails: 2
+din_slots: 7
+components:
+  diferencial_1:
+    type: diferencial
+  termica_2:
+    type: termica
+  termica_3:
+    type: termica
+  termica_4:
+    type: termica
+  termica_5:
+    type: termica
+  termica_6:
+    type: termica
+  termica_7:
+    type: termica
+  termica_8:
+    type: termica
+  termica_9:
+    type: termica
+  termica_10:
+    type: termica
+  termica_11:
+    type: termica
+  termica_12:
+    type: termica
+
+layout:
+  din_1:
+    - diferencial_1
+    - termica_2
+    - termica_3
+    - termica_4
+    - termica_5
+    - termica_6
+  din_2:
+    - termica_7
+    - termica_8
+    - termica_9
+    - termica_10
+    - termica_11
+    - termica_12
+
+notes: |
+  Main breaker: 100A
+  Location: utility room
