@@ -1,34 +1,57 @@
 schema: panel
-title: Electrical Panel
+title: Main Panel
 din_rails: 2
 din_slots: 7
 components:
   diferencial_1:
     type: diferencial
+    number: 1
     capacity: 25A
     sensitivity: 30mA
   termica_2:
     type: termica
+    number: 2
+    kind: C16
   termica_3:
     type: termica
+    number: 3
+    kind: C16
   termica_4:
     type: termica
+    number: 4
+    kind: C10
   termica_5:
     type: termica
+    number: 5
+    kind: C16
   termica_6:
     type: termica
+    number: 6
+    kind: C16
   termica_7:
     type: termica
+    number: 7
+    kind: C25
   termica_8:
     type: termica
+    number: 8
+    kind: C25
   termica_9:
     type: termica
+    number: 9
+    kind: C20
   termica_10:
     type: termica
+    number: 10
+    kind: C20
   termica_11:
     type: termica
+    number: 11
+    kind: C20
   termica_12:
     type: termica
+    number: 12
+    kind: C25
 
 layout:
   din_1:
@@ -45,6 +68,42 @@ layout:
     - termica_10
     - termica_11
     - termica_12
+
+conduits:
+  conduit_t_1:
+    location: T-10
+  conduit_t_2:
+    location: T-50
+
+  conduit_r_1:
+    location: R-10
+  conduit_r_2:
+    location: R-20
+  conduit_r_3:
+    location: R-30
+  conduit_r_4:
+    location: R-40
+
+  conduit_r_5:
+    location: R-65
+  conduit_r_6:
+    location: R-75
+
+  conduit_b_1:
+    location: B-25
+  conduit_b_2:
+    location: B-33
+  conduit_b_3:
+    location: B-41
+  conduit_b_4:
+    location: B-49
+  conduit_b_5:
+    location: B-57
+  conduit_b_6:
+    location: B-65
+
+  conduit_l_1:
+    location: L-85
 
 notes: |
   Main breaker: 100A

@@ -9,6 +9,11 @@ function parse(source) {
     components[id] = { ...c };
   }
 
+  const conduits = {};
+  for (const [id, c] of Object.entries(doc.conduits || {})) {
+    conduits[id] = { ...c };
+  }
+
   const layout = {};
   for (const [rail, items] of Object.entries(doc.layout || {})) {
     layout[rail] = Array.isArray(items) ? items : [];
@@ -19,6 +24,7 @@ function parse(source) {
     din_rails:  doc.din_rails ?? null,
     din_slots:  doc.din_slots ?? null,
     components,
+    conduits,
     layout,
     notes:      doc.notes     || '',
   };
