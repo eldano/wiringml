@@ -2,6 +2,9 @@ schema: wiring
 
 title: PCC.W.90
 
+notes:
+  - "3 way switch para luces de la cocina, emparejado con switch de la península"
+
 overviews:
   casing:
     type: 3x4

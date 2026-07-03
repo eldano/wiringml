@@ -4,6 +4,8 @@ title: PCC.E.C
 
 notes:
   - "- ⚠️ Switch corta neutro"
+  - "- ⚠️ Verificar qué conducto viene con electricidad y cuál va a PCC.E.0"
+  - "- La térmica T2 corta este circuito. Hay un ducto exclusivo para comunicar la térmica con este switch."
 
 overviews:
   casing:

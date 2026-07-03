@@ -5,9 +5,12 @@ title: PCC.E.90
 notes:
   - "- Switch top controla 2 luces, la de la entrada bajo techo y las de afuera de la pared del living."
   - "- Switch bottom controla las 2 luces de la cochera."
-  - "- El ducto izquierdo supongo que va a la pared exterior del living."
-  - "- El ducto derecho supongo que va hacia la luz de la entrada bajo techo y luego sigue hacia la cochera"
-  - "- Faltan los 3 cables grises que van a la consola de la alarma"
+  - "- El ducto izquierdo (1) va a la pared exterior del living."
+  - "- Al ducto derecho (2) le llega la fase y el neutro de la térmica (T3)"
+  - "- Por ese ducto también vuelven 4 cables que pasan por el panel de térmicas pero vuelven a salir por R3 hacia"
+  - "luz de la entrada bajo techo y luces de la cochera."
+  - "- No están representados los 3 cables grises chatos que vienen de la consola de la alarma (por la pared, no ducto)"
+  - "y se van 1 por el ducto izq y 2 por el derecho"
 
 overviews:
   casing:
