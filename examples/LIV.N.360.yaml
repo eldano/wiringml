@@ -3,20 +3,44 @@ schema: wiring
 title: LIV.N.360
 
 status:
-  completed: false
-  missing:
-    - Falta relevar todo porque está muy alto
+  completed: true
 
 notes:
   - "⚠️ Sin tapa!"
   - Luz general del living.
+  - Llegan 2 pares de cables, uno para la luz y el otro está empalmado (joint)
+  - La luz viene de una térmica y el empalmado de otra.
 
 overviews:
   casing:
     type: 3x4
+    conduit_1: {wall: bottom, position: left}
   cover:
     type: coverless
 
 components:
+  conduit_1:
+    type: conduit
+    x: 80
+    y: 320
+  light:
+    type: light
+    x: 80
+    y: 120
+  joint:
+    x: 300
+    y: 220
 
 wires:
+  - color: white
+    from: conduit_1.top
+    to: light.bottom
+  - color: white
+    from: conduit_1.top
+    to: light.bottom
+  - color: white
+    from: conduit_1.right
+    to: joint.bottom
+  - color: white
+    from: conduit_1.right
+    to: joint.bottom
