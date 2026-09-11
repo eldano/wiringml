@@ -1,0 +1,42 @@
+schema: wiring
+
+title: OFI.S.135
+
+status:
+  complete: false
+  missing:
+    - "Está incompleto. Falta el cableado y hay unos alambres adentro que no parecen servir para nada"
+
+overviews:
+  casing:
+    type: 3x4
+    conduit_1: {wall: right, position: center}
+    conduit_2: {wall: left, position: center}
+    conduit_3: {wall: bottom, position: center, external: true}
+  cover:
+    type: modules
+    modules:
+      - tipo_l
+      - tipo_f
+
+components:
+  conduit_2:
+    type: conduit
+    x: 0
+    y: 100
+  plug_linea:
+    type: tipo_l
+    x: 140
+    y: 200
+  plug_schuko:
+    type: tipo_f
+    x: 280
+    y: 180
+  conduit_1:
+    type: conduit
+    x: 400
+    y: 100
+  conduit_3:
+    type: conduit_ext
+    x: 190
+    y: 320

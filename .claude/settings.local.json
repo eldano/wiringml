@@ -9,7 +9,9 @@
       "Bash(node cli.js examples/LIV.yaml)",
       "Read(//tmp/**)",
       "Bash(node:*)",
-      "Read(//private/tmp/**)"
+      "Read(//private/tmp/**)",
+      "Bash(awk -F\"type: \" '{print $2}')",
+      "Bash(echo \"exit: $?\")"
     ]
   }
 }
