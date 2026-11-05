@@ -1,0 +1,44 @@
+schema: wiring
+
+title: BDP.E.90
+
+notes:
+  - "Switch para la luz del baño."
+  - "Parece que los cables llegan por conduit_2 y antes pasaron por BDP.S.C"
+
+overviews:
+  casing:
+    type: 3x4
+    conduit_1: {wall: top, position: right}
+    conduit_2: {wall: right, position: bottom}
+  cover:
+    type: modules
+    modules:
+      - closed
+      - switch-1p
+      - closed
+
+components:
+  conduit_1:
+    type: conduit
+    x: 340
+    y: 20
+  conduit_2:
+    type: conduit
+    x: 430
+    y: 280
+  switch:
+    type: switch-1p
+    x: 180
+    y: 180
+
+wires:
+  - color: red
+    from: switch.left
+    to: conduit_1.left
+  - color: red
+    from: conduit_1.bottom
+    to: conduit_2.left
+  - color: red
+    from: conduit_2.left
+    to: switch.right
