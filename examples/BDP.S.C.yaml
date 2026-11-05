@@ -2,6 +2,9 @@ schema: wiring
 
 title: BDP.S.C
 
+notes:
+  - "Vienen 2 circuitos por el conduit_1. Uno parece de enchufes y el otro de iluminación (rojo) (a confirmar)"
+
 overviews:
   casing:
     type: 3x4
