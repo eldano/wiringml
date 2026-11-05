@@ -1,0 +1,55 @@
+schema: wiring
+
+title: BDP.N.270
+
+notes:
+  - "El enchufe para el calefón del depósito"
+  - "Conduit_2 parece ir al enchufe del lavarropas en el lavadero (a confirmar)"
+  - "Todos los cables son blancos pero las tierras tienen cinta negra"
+
+overviews:
+  casing:
+    type: 3x4
+    conduit_1: {wall: left, position: bottom}
+    conduit_2: {wall: bottom, position: right}
+  cover:
+    type: modules
+    modules:
+      - closed
+      - tipo_l
+      - closed
+
+components:
+  conduit_1:
+    type: conduit
+    x: 0
+    y: 80
+  conduit_2:
+    type: conduit
+    x: 400
+    y: 350
+  plug:
+    type: tipo_l
+    x: 200
+    y: 160
+
+wires:
+  - color: white
+    from: conduit_1.right
+    to: plug.left.top
+  - color: white
+    from: conduit_1.right
+    to: plug.gnd.top
+  - color: white
+    from: conduit_1.right
+    to: plug.right.top
+
+  - color: white
+    from: plug.left.bottom
+    to: conduit_2.top
+  - color: white
+    from: plug.gnd.bottom
+    to: conduit_2.top
+  - color: white
+    from: plug.right.bottom
+    to: conduit_2.top
