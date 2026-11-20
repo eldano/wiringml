@@ -6,7 +6,9 @@ dims:
   right_height: 2.45
 
 status:
-  complete: true
+  complete: false
+  missing:
+    - "Falta el 2do switch."
 
 openings:
   - arch:

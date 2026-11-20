@@ -6,9 +6,7 @@ dims:
   right_height: 3.63
 
 status:
-  complete: false
-  missing:
-    - "Agregar distancias de plaqueta"
+  complete: true
 
 openings:
   - door:
