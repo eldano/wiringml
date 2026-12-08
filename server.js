@@ -7,6 +7,7 @@ const path = require('path');
 const yaml = require('js-yaml');
 
 const { process: processDiagram } = require('./src/index');
+const { FAVICON_LINK } = require('./src/favicon');
 
 const PORT         = 3050;
 const EXAMPLES_DIR = path.join(__dirname, 'examples');
@@ -63,6 +64,7 @@ const SHELL = (examples) => `<!DOCTYPE html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>WiringML</title>
+  ${FAVICON_LINK}
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
