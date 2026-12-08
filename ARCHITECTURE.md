@@ -16,7 +16,7 @@ Thin wrapper that reads a YAML file from `argv`, calls `process()`, and writes a
 
 ### `server.js` — Development Example Browser
 
-Express-style HTTP server (port 3050) that renders all files in `examples/` as a clickable sidebar. Clicking an example loads its SVG into the main area via hash-based routing (no page reload). Also exposes a `/status/<name>` JSON endpoint for checking diagram completion state. This file exists purely for developer ergonomics and is not part of the production pipeline.
+Plain Node.js HTTP server, built on the built-in `http` module with no framework (port 3050), that renders all files in `examples/` as a clickable sidebar. Clicking an example loads its SVG into the main area via hash-based routing (no page reload). Also exposes a `/status/<name>` JSON endpoint for checking diagram completion state. This file exists purely for developer ergonomics and is not part of the production pipeline.
 
 ### `src/index.js` — Core Pipeline Orchestrator
 
